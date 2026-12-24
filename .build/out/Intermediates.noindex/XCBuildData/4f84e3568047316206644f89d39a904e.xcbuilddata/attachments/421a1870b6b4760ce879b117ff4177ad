@@ -1,4 +1,0 @@
-module PanGstinAadhaar {
-header "PanGstinAadhaar-Swift.h"
-export *
-}
