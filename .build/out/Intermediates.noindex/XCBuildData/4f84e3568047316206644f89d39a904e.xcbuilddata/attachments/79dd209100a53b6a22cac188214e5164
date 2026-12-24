@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/PanGstinAadhaarTests-primary.dia",
+    "emit-module-dependencies" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/PanGstinAadhaarTests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/PanGstinAadhaarTests-primary-emit-module.dia",
+    "pch" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/PanGstinAadhaarTests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/PanGstinAadhaarTests-primary.swiftdeps"
+  },
+  "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/DerivedSources/test_entry_point.swift" : {
+    "const-values" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/test_entry_point.swiftconstvalues",
+    "dependencies" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/test_entry_point.d",
+    "diagnostics" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/test_entry_point.dia",
+    "index-unit-output-path" : "/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "llvm-bc" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/test_entry_point.bc",
+    "object" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "swift-dependencies" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/test_entry_point.swiftdeps",
+    "swiftmodule" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/test_entry_point~partial.swiftmodule"
+  },
+  "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/Tests/PanGstinAadhaarTests/ValidatorTests.swift" : {
+    "const-values" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/ValidatorTests.swiftconstvalues",
+    "dependencies" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/ValidatorTests.d",
+    "diagnostics" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/ValidatorTests.dia",
+    "index-unit-output-path" : "/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/ValidatorTests.o",
+    "llvm-bc" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/ValidatorTests.bc",
+    "object" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/ValidatorTests.o",
+    "swift-dependencies" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/ValidatorTests.swiftdeps",
+    "swiftmodule" : "/Users/apple/Desktop/PROJECTS/pub demo/PanGstinAadhaarSwift/PanGstinAadhaar/.build/out/Intermediates.noindex/PanGstinAadhaar.build/Debug/PanGstinAadhaarTests-p.build/Objects-normal/arm64/ValidatorTests~partial.swiftmodule"
+  }
+}

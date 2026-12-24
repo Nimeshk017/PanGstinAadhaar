@@ -1,0 +1,11 @@
+Target dependency graph (4 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'PanGstinAadhaarTests-product' in project 'PanGstinAadhaar'
+➜ Dependency on target 'PanGstinAadhaarTests-product' in project 'PanGstinAadhaar' via transitive dependency through 'PanGstinAadhaarTests-test-runner'
+➜ Explicit dependency on target 'PanGstinAadhaar-product' in project 'PanGstinAadhaar'
+➜ Explicit dependency on target 'PanGstinAadhaar' in project 'PanGstinAadhaar'
+Target 'PanGstinAadhaar-product' in project 'PanGstinAadhaar'
+➜ Explicit dependency on target 'PanGstinAadhaar' in project 'PanGstinAadhaar'
+Target 'PanGstinAadhaarTests-product' in project 'PanGstinAadhaar'
+➜ Explicit dependency on target 'PanGstinAadhaar' in project 'PanGstinAadhaar'
+Target 'PanGstinAadhaar' in project 'PanGstinAadhaar' (no dependencies)
